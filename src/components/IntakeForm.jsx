@@ -173,6 +173,10 @@ export default function IntakeForm() {
       >
         {submitting ? 'Sending…' : 'Send my enquiry →'}
       </button>
+      <p className="mt-3 text-xs text-muted">
+        I'll only use your details to reply about your project. See the{' '}
+        <a href="/privacy" className="underline hover:text-ink">privacy policy</a>.
+      </p>
 
       {submitError && (
         <p className="mt-2 text-sm text-danger">

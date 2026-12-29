@@ -8,6 +8,7 @@ import QuoteSection from './components/QuoteSection'
 import Footer from './components/Footer'
 import { BackgroundPaths } from './components/ui/background-paths'
 import ClientBriefPage from './pages/ClientBriefPage'
+import PrivacyPage from './pages/PrivacyPage'
 
 const AdminPage = lazy(() => import('./pages/AdminPage'))
 
@@ -44,6 +45,10 @@ export default function App() {
 
   if (path === '/brief') {
     return <ClientBriefPage />
+  }
+
+  if (path === '/privacy') {
+    return <PrivacyPage />
   }
 
   if (path !== '/' && path !== '/index.html') {

@@ -36,14 +36,19 @@ export default function Footer({ className = '' }) {
         {/* Row 2 */}
         <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-2 py-5 border-t border-footer-line">
           <p className="text-[13px] text-muted">
-            © {new Date().getFullYear()} Coylabs Development · Dublin, Ireland
+            © {new Date().getFullYear()} Ross Coy trading as Coylabs Development · Dublin, Ireland
           </p>
-          <a
-            href={`mailto:${CONTACT_EMAIL}`}
-            className="text-[13px] text-muted hover:text-ink transition-colors"
-          >
-            {CONTACT_EMAIL}
-          </a>
+          <div className="flex flex-wrap gap-x-5 gap-y-1">
+            <a href="/privacy" className="text-[13px] text-muted hover:text-ink transition-colors">
+              Privacy
+            </a>
+            <a
+              href={`mailto:${CONTACT_EMAIL}`}
+              className="text-[13px] text-muted hover:text-ink transition-colors"
+            >
+              {CONTACT_EMAIL}
+            </a>
+          </div>
         </div>
       </div>
     </footer>
